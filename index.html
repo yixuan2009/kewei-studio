@@ -475,6 +475,16 @@
     .apps-grid { grid-template-columns: 1fr; }
     .coming-modal .modal-card { padding: 32px 24px 24px; }
   }
+
+  #games{margin:58px 0;scroll-margin-top:98px}
+  #games .games-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(232px,100%),1fr));gap:18px}
+  #games article{display:flex;flex-direction:column;align-items:flex-start;padding:22px;background:white;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  #games img{border-radius:23%;box-shadow:var(--shadow-md)}
+  #games h3{line-height:1.28;margin:18px 0 8px}
+  #games p{font-size:14px;line-height:1.7;color:var(--ink-2);margin:0 0 20px}
+  #games a{font-size:14px;font-weight:600;color:var(--brand);margin-top:auto}
+  #games a:hover{text-decoration:underline}
+  #games .section-head{flex-wrap:wrap;gap:12px}
 </style>
 </head>
 <body>
@@ -490,6 +500,7 @@
       </div>
     </a>
     <nav class="nav-links">
+      <a href="#games"><span class="cn">游戏</span><span class="en-only">Games</span></a>
       <a href="#apps"><span class="cn">应用</span><span class="en-only">Apps</span></a>
       <a href="support.html"><span class="cn">技术支持</span><span class="en-only">Support</span></a>
       <a href="privacy.html"><span class="cn">隐私政策</span><span class="en-only">Privacy</span></a>
@@ -507,16 +518,16 @@
   <div class="container">
     <div class="eyebrow">
       <span class="dot"></span>
-      <span class="cn">独立 Apple 开发者 · 一直在更新</span>
-      <span class="en-only">Indie Apple Developer · Always shipping</span>
+      <span class="cn">独立开发 · iOS 与 Android</span>
+      <span class="en-only">Independent studio · iOS & Android</span>
     </div>
     <h1 class="hero-title">
       <span class="cn">把日常的小事，<br/>做成 <span class="grad">小而美的应用。</span></span>
       <span class="en-only">Small everyday tasks,<br/>turned into <span class="grad">delightful apps.</span></span>
     </h1>
     <p class="hero-sub">
-      <span class="cn">我们是「可为工作室」。专注于为 iPhone 与 iPad 设计实用、专业、好用的工具类应用。</span>
-      <span class="en-only">We're Kewei Studio — crafting practical, polished, and dependable iOS/iPadOS tools.</span>
+      <span class="cn">我们是「可为工作室」。为 iPhone 和 iPad 设计实用工具，也为 Android 玩家制作休闲游戏。</span>
+      <span class="en-only">We're Kewei Studio — we make practical tools for iPhone and iPad, and casual games for Android.</span>
     </p>
     <p class="hero-sub-en">
       <span class="cn">Practical · Polished · Dependable</span>
@@ -531,7 +542,7 @@
     <div class="section-head">
       <div>
         <div class="en">PRODUCTS · <span class="cn">作品</span><span class="en-only">作品</span></div>
-        <h2><span class="cn">我们的应用</span><span class="en-only">Our apps</span></h2>
+        <h2><span class="cn">Apple 应用</span><span class="en-only">Apple apps</span></h2>
       </div>
       <span class="count">
         <span class="cn">在售 1 款 · 开发中 2 款</span>
@@ -634,6 +645,11 @@
 
     </div>
 
+    <section id="games" aria-labelledby="gameTitle"><div class="section-head"><div><div class="en">GOOGLE PLAY · KVAGE</div><h2 id="gameTitle"><span class="cn">休闲游戏</span><span class="en-only">Android games</span></h2></div><a href="https://sites.google.com/view/kvagestudio/"><span class="cn">游戏隐私政策 ↗</span><span class="en-only">Game privacy policy ↗</span></a></div><div class="games-grid">
+<article><img width="88" height="88" loading="lazy" src="game-icons/water.png" alt=""><h3>Water Sort Puzzle-Coloring Liquid</h3><p><span class="cn">轻点试管倒出彩色液体，让每种颜色各归一管。</span><span class="en-only">Pour one layer at a time until every color has a tube of its own.</span></p><a href="https://play.google.com/store/apps/details?id=com.kvage.waterpuzzle" aria-label="Water Sort Puzzle-Coloring Liquid · Google Play">Google Play ↗</a></article>
+<article><img width="88" height="88" loading="lazy" src="game-icons/balls.png" alt=""><h3>Candy Ball Sort Puzzle</h3><p><span class="cn">移动糖果球，巧用空管，把相同颜色归到一起。</span><span class="en-only">Move candy balls between tubes and group matching colors.</span></p><a href="https://play.google.com/store/apps/details?id=com.Kvage.CandyBallSort" aria-label="Candy Ball Sort Puzzle · Google Play">Google Play ↗</a></article>
+<article><img width="88" height="88" loading="lazy" src="game-icons/sweet.png" alt=""><h3>Sweet Sugar Candy Match3 Crit</h3><p><span class="cn">交换相邻糖果，触发连锁消除，在步数用尽前完成目标。</span><span class="en-only">Swap sweets, set off cascades and reach your goal before moves run out.</span></p><a href="https://play.google.com/store/apps/details?id=com.kvage.sweetsugar2021" aria-label="Sweet Sugar Candy Match3 Crit · Google Play">Google Play ↗</a></article>
+<article><img width="88" height="88" loading="lazy" src="game-icons/fruit.png" alt=""><h3>Fruits Shooting</h3><p><span class="cn">看准水果旋转的节奏，瞄准空隙投出飞刀。</span><span class="en-only">Time each throw to land in a gap on the spinning fruit.</span></p><a href="https://play.google.com/store/apps/details?id=com.shawgame.fruitshit" aria-label="Fruits Shooting · Google Play">Google Play ↗</a></article></div></section>
     <!-- Studio info -->
     <div class="studio-info">
       <div class="studio-badge">K</div>
