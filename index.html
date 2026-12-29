@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>可为工作室 · Kewei Studio</title>
+<title>可为工作室 · Kewei Studio | Kvage Android Games &amp; iOS Apps</title>
+<meta name="description" content="可为工作室的 Android 休闲游戏与 iOS 工具。Explore Kvage Android games including detective puzzles, match-3, home design and color sorting. Find gameplay tips and Google Play links." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -484,6 +485,10 @@
   #games p{font-size:14px;line-height:1.7;color:var(--ink-2);margin:0 0 20px}
   #games a{font-size:14px;font-weight:600;color:var(--brand);margin-top:auto}
   #games a:hover{text-decoration:underline}
+  #games .links{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;width:100%;margin-top:auto}
+  #games .links a{margin:0}
+  #games .links a:last-child,#games .preview{font-size:13px;color:#515b78}
+  #games .preview{border-radius:10px;padding:4px 9px;background:#f1f3fa}
   #games .section-head{flex-wrap:wrap;gap:12px}
 </style>
 </head>
@@ -645,11 +650,19 @@
 
     </div>
 
-    <section id="games" aria-labelledby="gameTitle"><div class="section-head"><div><div class="en">GOOGLE PLAY · KVAGE</div><h2 id="gameTitle"><span class="cn">休闲游戏</span><span class="en-only">Android games</span></h2></div><a href="https://sites.google.com/view/kvagestudio/"><span class="cn">游戏隐私政策 ↗</span><span class="en-only">Game privacy policy ↗</span></a></div><div class="games-grid">
-<article><img width="88" height="88" loading="lazy" src="game-icons/water.png" alt=""><h3>Water Sort Puzzle-Coloring Liquid</h3><p><span class="cn">轻点试管倒出彩色液体，让每种颜色各归一管。</span><span class="en-only">Pour one layer at a time until every color has a tube of its own.</span></p><a href="https://play.google.com/store/apps/details?id=com.kvage.waterpuzzle" aria-label="Water Sort Puzzle-Coloring Liquid · Google Play">Google Play ↗</a></article>
-<article><img width="88" height="88" loading="lazy" src="game-icons/balls.png" alt=""><h3>Candy Ball Sort Puzzle</h3><p><span class="cn">移动糖果球，巧用空管，把相同颜色归到一起。</span><span class="en-only">Move candy balls between tubes and group matching colors.</span></p><a href="https://play.google.com/store/apps/details?id=com.Kvage.CandyBallSort" aria-label="Candy Ball Sort Puzzle · Google Play">Google Play ↗</a></article>
-<article><img width="88" height="88" loading="lazy" src="game-icons/sweet.png" alt=""><h3>Sweet Sugar Candy Match3 Crit</h3><p><span class="cn">交换相邻糖果，触发连锁消除，在步数用尽前完成目标。</span><span class="en-only">Swap sweets, set off cascades and reach your goal before moves run out.</span></p><a href="https://play.google.com/store/apps/details?id=com.kvage.sweetsugar2021" aria-label="Sweet Sugar Candy Match3 Crit · Google Play">Google Play ↗</a></article>
-<article><img width="88" height="88" loading="lazy" src="game-icons/fruit.png" alt=""><h3>Fruits Shooting</h3><p><span class="cn">看准水果旋转的节奏，瞄准空隙投出飞刀。</span><span class="en-only">Time each throw to land in a gap on the spinning fruit.</span></p><a href="https://play.google.com/store/apps/details?id=com.shawgame.fruitshit" aria-label="Fruits Shooting · Google Play">Google Play ↗</a></article></div></section>
+    <section id="games" aria-labelledby="gameTitle"><div class="section-head"><div><div class="en">GOOGLE PLAY · KVAGE</div><h2 id="gameTitle"><span class="cn" lang="zh-CN">休闲游戏</span><span class="en-only" lang="en">Android games</span></h2></div></div><div class="games-grid">
+<article id="game-iqchallengepuzzle"><img width="88" height="88" loading="lazy" src="game-icons/iqchallengepuzzle.png" alt=""><h3><span class="cn" lang="zh-CN">不休的神探</span><span class="en-only" lang="en">Detective Paws: Brain Puzzles</span></h3><p><span class="cn" lang="zh-CN">跟着橘猫翻开手绘题本。拖动题目、旋转图形，在 258 道脑筋急转弯里找线索。</span><span class="en-only" lang="en">Solve 258 hand-drawn brain teasers with an orange cat. Try rotating a shape or moving the question itself.</span></p><div class="links"><a aria-label="Detective Paws: Brain Puzzles · Google Play" href="https://play.google.com/store/apps/details?id=com.shawgame.iqchallengepuzzle">Google Play ↗</a><a href="/iqchallengepuzzle-privacy.html"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-matchhome"><img width="88" height="88" loading="lazy" src="game-icons/matchhome.png" alt=""><h3><span class="cn" lang="zh-CN">梦想小宅</span><span class="en-only" lang="en">Dream Cottage: Match &amp; Decor</span></h3><p><span class="cn" lang="zh-CN">玩糖果三消赢星星，从海边露台到阁楼，亲手装修六个空间。</span><span class="en-only" lang="en">Earn stars in match-3 puzzles and decorate six spaces, from a seaside terrace to a cozy attic.</span></p><div class="links"><a aria-label="Dream Cottage: Match &amp; Decor · Google Play" href="https://play.google.com/store/apps/details?id=com.shawgame.matchhome">Google Play ↗</a><a href="/matchhome-privacy.html"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-rainbow"><img width="88" height="88" loading="lazy" src="game-icons/rainbow.png" alt=""><h3><span class="cn" lang="zh-CN">彩虹糖消消乐</span><span class="en-only" lang="en">Rainbow Candy Quest</span></h3><p><span class="cn" lang="zh-CN">和小鼹鼠探索彩虹浮岛。在 290 关糖果三消里合成条纹糖，帮猫头鹰找到出口。</span><span class="en-only" lang="en">Explore 290 match-3 puzzles with a little mole. Make striped candies and clear a path for stranded owls.</span></p><div class="links"><a aria-label="Rainbow Candy Quest · Google Play" href="https://play.google.com/store/apps/details?id=com.a4game.rainbowcandyquest">Google Play ↗</a><a href="rainbow-candy-privacy.html"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-water"><img width="88" height="88" loading="lazy" src="game-icons/water.png" alt=""><h3><span class="cn" lang="zh-CN">经典水排序</span><span class="en-only" lang="en">Water Sort: Color Puzzle</span></h3><p><span class="cn" lang="zh-CN">把同色液体倒进一支试管。留好空管，试着用更少的步骤完成水排序。</span><span class="en-only" lang="en">Pour one layer at a time in this water sort puzzle. Keep a spare tube handy to separate the last two colors.</span></p><div class="links"><a aria-label="Water Sort: Color Puzzle · Google Play" href="https://play.google.com/store/apps/details?id=com.kvage.waterpuzzle">Google Play ↗</a><a href="https://sites.google.com/view/kvagestudio/"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-balls"><img width="88" height="88" loading="lazy" src="game-icons/balls.png" alt=""><h3><span class="cn" lang="zh-CN">糖果球排序</span><span class="en-only" lang="en">Candy Ball Sort Puzzle</span></h3><p><span class="cn" lang="zh-CN">把糖果球按颜色分装。先挪哪一颗，才能给下一种颜色腾出整支空管？</span><span class="en-only" lang="en">Sort candy balls by color. Plan each move to free up an empty tube for the next stack.</span></p><div class="links"><a aria-label="Candy Ball Sort Puzzle · Google Play" href="https://play.google.com/store/apps/details?id=com.Kvage.CandyBallSort">Google Play ↗</a><a href="https://sites.google.com/view/kvagestudio/"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-sweet"><img width="88" height="88" loading="lazy" src="game-icons/sweet.png" alt=""><h3><span class="cn" lang="zh-CN">甜心糖果消消乐</span><span class="en-only" lang="en">Sweet Sugar Match</span></h3><p><span class="cn" lang="zh-CN">交换相邻糖果，凑齐三个同色糖果。用连锁消除节省步数，完成关卡目标。</span><span class="en-only" lang="en">Swap neighboring sweets to match three. Set off a cascade and finish the level before you run out of moves.</span></p><div class="links"><a aria-label="Sweet Sugar Match · Google Play" href="https://play.google.com/store/apps/details?id=com.kvage.sweetsugar2021">Google Play ↗</a><a href="https://sites.google.com/view/kvagestudio/"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-fruit"><img width="88" height="88" loading="lazy" src="game-icons/fruit.png" alt=""><h3><span class="cn" lang="zh-CN">水果投掷</span><span class="en-only" lang="en">Fruits Shooting</span></h3><p><span class="cn" lang="zh-CN">观察水果旋转的节奏，瞄准空隙投出飞刀。空位越来越小，考验出手时机。</span><span class="en-only" lang="en">Aim for a gap on the spinning fruit. Time each knife throw as the target fills up.</span></p><div class="links"><a aria-label="Fruits Shooting · Google Play" href="https://play.google.com/store/apps/details?id=com.shawgame.fruitshit">Google Play ↗</a><a href="https://sites.google.com/view/kvagestudio/"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-harbor"><img width="88" height="88" loading="lazy" src="game-icons/harbor.png" alt=""><h3><span class="cn" lang="zh-CN">港湾停车场：汽车华容道</span><span class="en-only" lang="en">Harbor Parking: Slide Puzzle</span></h3><p><span class="cn" lang="zh-CN">在 40 个港区滑动汽车，疏通拥挤的停车场，为条纹车让出一条路。</span><span class="en-only" lang="en">Slide cars forward or back to guide the striped car out of a traffic jam across 40 harbor districts.</span></p><div class="links"><span class="preview"><span class="cn" lang="zh-CN">开发预览</span><span class="en-only" lang="en">Preview</span></span><a href="/harbor-parking-privacy.html"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-yigeyi"><img width="88" height="88" loading="lazy" src="game-icons/yigeyi.png" alt=""><h3><span class="cn" lang="zh-CN">今天只挣一个亿</span><span class="en-only" lang="en">今天只挣一个亿 · Riverside Shop</span></h3><p><span class="cn" lang="zh-CN">从水乡橘子摊起步，观察行情、安排进货和开分店，体验橘猫掌柜的模拟经营日常。</span><span class="en-only" lang="en">Run a riverside shop as an orange cat. Stock fruit, follow market prices and open new branches. In Chinese.</span></p><div class="links"><span class="preview"><span class="cn" lang="zh-CN">开发预览</span><span class="en-only" lang="en">Preview</span></span><a href="/yigeyi-privacy.html"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-otterreef"><img width="88" height="88" loading="lazy" src="game-icons/otterreef.png" alt=""><h3><span class="cn" lang="zh-CN">海獭泡泡龙：救救小鱼</span><span class="en-only" lang="en">Bubble Shooter: Otter Reef</span></h3><p><span class="cn" lang="zh-CN">和小海獭一起闯过 34 关珊瑚礁。瞄准墙边反弹泡泡，消除同色泡泡救出小鱼。</span><span class="en-only" lang="en">Bank shots off the walls and pop matching bubbles to rescue fish in 34 coral reef puzzles.</span></p><div class="links"><span class="preview"><span class="cn" lang="zh-CN">开发预览</span><span class="en-only" lang="en">Preview</span></span><a href="/otterreef-privacy.html"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+<article id="game-moonkit"><img width="88" height="88" loading="lazy" src="game-icons/moonkit.png" alt=""><h3><span class="cn" lang="zh-CN">宝石连线消除：月猫工坊</span><span class="en-only" lang="en">Gem Link Puzzle: Moonkit</span></h3><p><span class="cn" lang="zh-CN">一笔连起同色宝石，给白色星钻腾出下落的路径。和月猫挑战 47 关宝石连线谜题。</span><span class="en-only" lang="en">Connect gems in one swipe and let the star diamonds drop. Solve 47 gem link puzzles with Moonkit.</span></p><div class="links"><span class="preview"><span class="cn" lang="zh-CN">开发预览</span><span class="en-only" lang="en">Preview</span></span><a href="/moonkit-privacy.html"><span class="cn" lang="zh-CN">隐私政策</span><span class="en-only" lang="en">Privacy</span></a></div></article>
+</div></section>
     <!-- Studio info -->
     <div class="studio-info">
       <div class="studio-badge">K</div>
@@ -725,16 +738,17 @@
 
 <script>
   // Shared language state — synced across all pages via localStorage
+  const fallback = /^zh/i.test(navigator.language) ? 'zh' : 'en';
   let LANG = (function(){
-    try { return localStorage.getItem('kewei-lang') || 'zh'; } catch(e) { return 'zh'; }
+    try { return localStorage.getItem('kewei-lang') || fallback; } catch(e) { return fallback; }
   })();
-  document.documentElement.setAttribute('data-lang', LANG);
+  document.documentElement.setAttribute('data-lang', LANG); document.documentElement.lang = LANG === 'zh' ? 'zh-CN' : 'en';
   document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.toggle('active', b.dataset.lang === LANG));
   document.querySelectorAll('.lang-toggle button').forEach(btn => {
     btn.addEventListener('click', e => {
       e.preventDefault();
       LANG = btn.dataset.lang;
-      document.documentElement.setAttribute('data-lang', LANG);
+      document.documentElement.setAttribute('data-lang', LANG); document.documentElement.lang = LANG === 'zh' ? 'zh-CN' : 'en';
       try { localStorage.setItem('kewei-lang', LANG); } catch(e) {}
       document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.toggle('active', b === btn));
     });
@@ -743,7 +757,7 @@
   window.addEventListener('storage', e => {
     if (e.key === 'kewei-lang' && e.newValue && e.newValue !== LANG) {
       LANG = e.newValue;
-      document.documentElement.setAttribute('data-lang', LANG);
+      document.documentElement.setAttribute('data-lang', LANG); document.documentElement.lang = LANG === 'zh' ? 'zh-CN' : 'en';
       document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.toggle('active', b.dataset.lang === LANG));
     }
   });
